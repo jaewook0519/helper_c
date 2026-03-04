@@ -1,0 +1,9 @@
+# Visual Studio
+.vs/
+# Visual Studio Code
+.vscode/
+
+**/*.log
+**/*.o
+**/*.out
+**/*.exe
